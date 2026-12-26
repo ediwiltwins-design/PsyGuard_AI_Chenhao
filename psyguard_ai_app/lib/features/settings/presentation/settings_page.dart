@@ -20,7 +20,7 @@ class SettingsPage extends ConsumerStatefulWidget {
 }
 
 class _SettingsPageState extends ConsumerState<SettingsPage> {
-  static const _recommendedBaseUrl = 'https://free.v36.cm';
+  static const _recommendedBaseUrl = 'https://api.openai.com';
   static const _recommendedModel = 'gpt-4o-mini';
 
   final _baseUrlController = TextEditingController();
